@@ -10,7 +10,7 @@ pipeline {
 
                 script {
 
-                   bat echo 'this is a message from the public git repo'
+                   echo ''this is a message from the public git repo'
 
                 }
 
